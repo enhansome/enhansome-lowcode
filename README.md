@@ -2,8 +2,8 @@
 
 ## 全栈平台
 
-* [Appsmith](https://www.appsmith.com/)（[Github](https://github.com/appsmithorg/appsmith) ⭐ 41,323 | 🐛 4,494 | 🌐 TypeScript | 📅 2026-11-29）
-* [ILLA Cloud/艾拉云](https://www.illacloud.com/)（[Github](https://github.com/illacloud/illa-builder) ⭐ 12,367 | 🐛 44 | 🌐 TypeScript | 📅 2026-11-23）
+* [Appsmith](https://www.appsmith.com/)（[Github](https://github.com/appsmithorg/appsmith) ⭐ 41,327 | 🐛 4,495 | 🌐 TypeScript | 📅 2026-11-30）
+* [ILLA Cloud/艾拉云](https://www.illacloud.com/)（[Github](https://github.com/illacloud/illa-builder) ⭐ 12,369 | 🐛 44 | 🌐 TypeScript | 📅 2026-11-23）
 * [明道云](https://www.mingdao.com/) 支持公共云和私有部署，私有部署在Github可获得[免费社区版下载](https://github.com/mingdaocom/private-deployment) ⭐ 378 | 🐛 1 | 📅 2025-12-16
 * [双链DaaS](https://github.com/doublechaintech/daas-start-kit) ⭐ 164 | 🐛 0 | 🌐 TypeScript | 📅 2024-10-23
   * [大型系统构建案例-1.5K Stars](https://github.com/doublechaintech/scm-biz-suite) ⭐ 2,823 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-10
@@ -22,7 +22,7 @@
   * [前端服务化——页面搭建工具的死与生](https://www.cnblogs.com/sskyy/p/6496287.html)
 * [阿里-宜搭](https://www.aliwork.com/)
 * 阿里-通用低代码基础设施
-  * [阿里开源的低代码引擎](https://github.com/alibaba/lowcode-engine) ⭐ 15,869 | 🐛 665 | 🌐 TypeScript | 📅 2025-03-10 | [官网](https://lowcode-engine.cn)
+  * [阿里开源的低代码引擎](https://github.com/alibaba/lowcode-engine) ⭐ 15,868 | 🐛 665 | 🌐 TypeScript | 📅 2025-03-10 | [官网](https://lowcode-engine.cn)
   * [低代码引擎搭建协议规范](https://lowcode-engine.cn/lowcode) | [低代码引擎物料协议规范](https://lowcode-engine.cn/material) | [低代码引擎资产包协
     议规范](https://lowcode-engine.cn/assets)
   * [阿里低代码引擎和生态建设实战及思考](https://mp.weixin.qq.com/s/MI6MrUKKydtnSdO4xq6jwA)
@@ -136,7 +136,7 @@
 
 仅包含前端部分的 low code 平台
 
-* [阿里-bi designer](https://github.com/dt-fe/weekly/blob/v2/164.%E7%B2%BE%E8%AF%BB%E3%80%8A%E6%95%B0%E6%8D%AE%E6%90%AD%E5%BB%BA%E5%BC%95%E6%93%8E%20bi-designer%20API-%E8%AE%BE%E8%AE%A1%E5%99%A8%E3%80%8B.md) ⭐ 31,724 | 🐛 30 | 🌐 JavaScript | 📅 2024-09-09
+* [阿里-bi designer](https://github.com/dt-fe/weekly/blob/v2/164.%E7%B2%BE%E8%AF%BB%E3%80%8A%E6%95%B0%E6%8D%AE%E6%90%AD%E5%BB%BA%E5%BC%95%E6%93%8E%20bi-designer%20API-%E8%AE%BE%E8%AE%A1%E5%99%A8%E3%80%8B.md) ⭐ 31,726 | 🐛 30 | 🌐 JavaScript | 📅 2024-09-09
 
 * \[LLMStack] (<https://github.com/trypromptly/LLMStack> ⭐ 2,307 | 🐛 28 | 🌐 Python | 📅 2024-12-11)
 
@@ -162,7 +162,7 @@
 * [点石](https://www.h5ds.com/)
 
 * 腾讯-tmagic-editor
-  * [开源的页面可视化搭建编辑器tmagic-editor](https://github.com/Tencent/tmagic-editor) ⭐ 4,966 | 🐛 85 | 🌐 TypeScript | 📅 2026-11-24
+  * [开源的页面可视化搭建编辑器tmagic-editor](https://github.com/Tencent/tmagic-editor) ⭐ 4,969 | 🐛 83 | 🌐 TypeScript | 📅 2026-11-30
 
 * 京东-通天塔
   * [京东商城活动页面构建系统——通天塔](https://blog.csdn.net/zl1zl2zl3/article/details/84661421)
@@ -218,20 +218,20 @@
 
 ## ![Open Source Love svg3](https://badges.frapsoft.com/os/v3/open-source.svg?v=103)
 
-* [jeecg-boot](https://github.com/zhangdaiscott/jeecg-boot) ⭐ 48,663 | 🐛 9 | 🌐 Java | 📅 2026-11-11
-* [好未来晓黑板go-zero微服务框架](https://github.com/tal-tech/go-zero) ⭐ 33,450 | 🐛 272 | 🌐 Go | 📅 2026-11-27: 你不需要懂微服务，懂业务就行
-* [NocoBase](https://github.com/nocobase/nocobase) ⭐ 25,044 | 🐛 303 | 🌐 TypeScript | 📅 2026-11-29：极易扩展的无代码开发平台
-* [百度-amis](https://github.com/baidu/amis) ⭐ 18,891 | 🐛 1,714 | 🌐 TypeScript | 📅 2026-11-27
+* [jeecg-boot](https://github.com/zhangdaiscott/jeecg-boot) ⭐ 48,676 | 🐛 10 | 🌐 Java | 📅 2026-11-11
+* [好未来晓黑板go-zero微服务框架](https://github.com/tal-tech/go-zero) ⭐ 33,452 | 🐛 271 | 🌐 Go | 📅 2026-11-29: 你不需要懂微服务，懂业务就行
+* [NocoBase](https://github.com/nocobase/nocobase) ⭐ 25,061 | 🐛 289 | 🌐 TypeScript | 📅 2026-11-30：极易扩展的无代码开发平台
+* [百度-amis](https://github.com/baidu/amis) ⭐ 18,889 | 🐛 1,716 | 🌐 TypeScript | 📅 2026-11-27
   * [Ovine](https://github.com/CareyToboo/ovine) ⭐ 745 | 🐛 30 | 🌐 JavaScript | 📅 2026-02-03：基于 amis 补全了路由、权限相关的组件
   * [爱速搭](https://suda.baidu.com/)
-* <https://github.com/alibaba/lowcode-engine> ⭐ 15,869 | 🐛 665 | 🌐 TypeScript | 📅 2025-03-10
-* [form-generator](https://github.com/JakHuang/form-generator) ⭐ 9,303 | 🐛 137 | 🌐 Vue | 📅 2023-04-13：Element UI表单设计及代码生成器
+* <https://github.com/alibaba/lowcode-engine> ⭐ 15,868 | 🐛 665 | 🌐 TypeScript | 📅 2025-03-10
+* [form-generator](https://github.com/JakHuang/form-generator) ⭐ 9,302 | 🐛 137 | 🌐 Vue | 📅 2023-04-13：Element UI表单设计及代码生成器
 * [form-render](https://github.com/alibaba/form-render) ⭐ 7,845 | 🐛 60 | 🌐 TypeScript | 📅 2026-05-26：通过 JSON Schema 生成标准 Form，基于React
-* [鲁班 H5](https://github.com/ly525/luban-h5) ⭐ 6,250 | 🐛 109 | 🌐 JavaScript | 📅 2026-01-03
-* [Mall-Cook](https://github.com/wangyuan389/mall-cook) ⭐ 5,616 | 🐛 16 | 🌐 Vue | 📅 2026-05-25
+* [鲁班 H5](https://github.com/ly525/luban-h5) ⭐ 6,251 | 🐛 109 | 🌐 JavaScript | 📅 2026-01-03
+* [Mall-Cook](https://github.com/wangyuan389/mall-cook) ⭐ 5,617 | 🐛 16 | 🌐 Vue | 📅 2026-05-25
 * [运满满-码良](https://github.com/ymm-tech/gods-pen) ⭐ 4,437 | 🐛 43 | 🌐 Vue | 📅 2023-02-25
   * [如何设计高扩展的在线网页制作平台](https://juejin.im/post/5bd83daee51d4524b50d23b5)
-* [rxeditor](https://github.com/rxwater/rxeditor) ⭐ 3,744 | 🐛 38 | 🌐 TypeScript | 📅 2024-09-03
+* [rxeditor](https://github.com/rxwater/rxeditor) ⭐ 3,745 | 🐛 38 | 🌐 TypeScript | 📅 2024-09-03
 * [Vue-Layout](https://github.com/jaweii/Vue-Layout) ⭐ 3,245 | 🐛 12 | 🌐 JavaScript | 📅 2019-11-12
 * [sparrow-js](https://github.com/sparrow-js/sparrow) ⚠️ Archived
   * [实时输出前端代码，折腾大半年的开源项目 sparrow-js](https://www.v2ex.com/t/718505)
@@ -244,7 +244,7 @@
 * [pipeline-editor](https://github.com/page-pipepline/pipeline-editor) ⭐ 1,014 | 🐛 17 | 🌐 JavaScript | 📅 2023-01-07
   * [【第1524期】页面可视化搭建工具技术要点](https://mp.weixin.qq.com/s/90JJAFhGokKmicOQZxdAGg)
 * [h5maker](https://github.com/zhengguorong/h5maker) ⭐ 908 | 🐛 61 | 🌐 Vue | 📅 2026-02-11
-* [h5-factory](https://github.com/yangyuji/h5-factory) ⭐ 852 | 🐛 23 | 🌐 Vue | 📅 2023-03-03
+* [h5-factory](https://github.com/yangyuji/h5-factory) ⭐ 853 | 🐛 23 | 🌐 Vue | 📅 2023-03-03
   * [一个简单易用的电商活动页面生成系统](https://juejin.im/post/5cf328706fb9a07f042030f0)
 * [阿里-sula](https://github.com/umijs/sula) ⭐ 780 | 🐛 63 | 🌐 TypeScript | 📅 2022-11-11
 * [Esview ](https://github.com/furioussoul/esview) ⭐ 771 | 🐛 6 | 🌐 JavaScript | 📅 2024-09-19
@@ -289,9 +289,9 @@
 
 ***
 
-* <https://github.com/odoo/odoo> ⭐ 56,186 | 🐛 11,337 | 🌐 Python | 📅 2026-11-29
-* <https://github.com/frappe/frappe> ⭐ 11,173 | 🐛 1,192 | 🌐 Python | 📅 2026-11-29
-* <https://github.com/BuilderIO/builder> ⭐ 8,892 | 🐛 182 | 🌐 TypeScript | 📅 2026-11-27
+* <https://github.com/odoo/odoo> ⭐ 56,204 | 🐛 11,343 | 🌐 Python | 📅 2026-11-30
+* <https://github.com/frappe/frappe> ⭐ 11,180 | 🐛 1,202 | 🌐 Python | 📅 2026-11-30
+* <https://github.com/BuilderIO/builder> ⭐ 8,893 | 🐛 181 | 🌐 TypeScript | 📅 2026-11-30
 * <https://github.com/blocks/blocks> ⭐ 5,096 | 🐛 68 | 🌐 JavaScript | 📅 2026-11-28
 * <https://github.com/imgcook/imove> ⭐ 3,717 | 🐛 41 | 🌐 TypeScript | 📅 2022-03-22
 * <https://github.com/vigetlabs/colonel-kurtz> ⭐ 320 | 🐛 33 | 🌐 JavaScript | 📅 2023-06-03
@@ -336,7 +336,7 @@
 
 ## 技术点
 
-* [161.精读《可视化搭建思考 - 富文本搭建》](https://github.com/dt-fe/weekly/issues/262) ⭐ 31,724 | 🐛 30 | 🌐 JavaScript | 📅 2024-09-09
+* [161.精读《可视化搭建思考 - 富文本搭建》](https://github.com/dt-fe/weekly/issues/262) ⭐ 31,726 | 🐛 30 | 🌐 JavaScript | 📅 2024-09-09
 * [流动的数据——使用 RxJS 构造复杂单页应用的数据逻辑](https://github.com/xufei/blog/issues/38) ⭐ 6,625 | 🐛 30 | 📅 2024-08-01
 * [低代码与大语言模型的探索实践](https://github.com/woai3c/Front-end-articles/issues/45) ⭐ 1,640 | 🐛 40 | 🌐 JavaScript | 📅 2026-11-16
 * 可逆计算
@@ -513,4 +513,4 @@
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._

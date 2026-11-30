@@ -15,11 +15,11 @@
             "id": 275993885,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-29T01:41:07Z",
-            "open_issues": 4494,
+            "last_commit": "2026-11-30T08:53:01Z",
+            "open_issues": 4495,
             "owner": "appsmithorg",
             "repo": "appsmith",
-            "stars": 41323,
+            "stars": 41327,
             "topics": [
               "admin-dashboard",
               "admin-panels",
@@ -61,7 +61,7 @@
             "open_issues": 44,
             "owner": "illacloud",
             "repo": "illa-builder",
-            "stars": 12367,
+            "stars": 12369,
             "topics": [
               "aiagent",
               "app-builder",
@@ -234,7 +234,7 @@
                 "open_issues": 665,
                 "owner": "alibaba",
                 "repo": "lowcode-engine",
-                "stars": 15869,
+                "stars": 15868,
                 "topics": [
                   "alibaba",
                   "low-code",
@@ -398,7 +398,7 @@
             "open_issues": 30,
             "owner": "ascoders",
             "repo": "weekly",
-            "stars": 31724,
+            "stars": 31726,
             "topics": [
               "awesome",
               "frontend",
@@ -531,11 +531,11 @@
                 "id": 460314453,
                 "language": "TypeScript",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-24T11:47:20Z",
-                "open_issues": 85,
+                "last_commit": "2026-11-30T07:08:11Z",
+                "open_issues": 83,
                 "owner": "Tencent",
                 "repo": "tmagic-editor",
-                "stars": 4966,
+                "stars": 4969,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:13:58.128Z"
@@ -561,10 +561,10 @@
             "language": "Java",
             "license": "Apache-2.0",
             "last_commit": "2026-11-11T14:09:01Z",
-            "open_issues": 9,
+            "open_issues": 10,
             "owner": "jeecgboot",
             "repo": "JeecgBoot",
-            "stars": 48663,
+            "stars": 48676,
             "topics": [
               "activiti",
               "agent",
@@ -602,11 +602,11 @@
             "id": 285864199,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-11-27T19:53:01Z",
-            "open_issues": 272,
+            "last_commit": "2026-11-29T15:21:41Z",
+            "open_issues": 271,
             "owner": "zeromicro",
             "repo": "go-zero",
-            "stars": 33450,
+            "stars": 33452,
             "topics": [
               "ai-native",
               "ai-native-development",
@@ -644,11 +644,11 @@
             "id": 306829688,
             "language": "TypeScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-29T07:49:24Z",
-            "open_issues": 303,
+            "last_commit": "2026-11-30T08:40:35Z",
+            "open_issues": 289,
             "owner": "nocobase",
             "repo": "nocobase",
-            "stars": 25044,
+            "stars": 25061,
             "topics": [
               "admin-dashboard",
               "agent-harness",
@@ -723,10 +723,10 @@
             "language": "TypeScript",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T09:08:27Z",
-            "open_issues": 1714,
+            "open_issues": 1716,
             "owner": "baidu",
             "repo": "amis",
-            "stars": 18891,
+            "stars": 18889,
             "topics": [
               "admin",
               "frontend",
@@ -756,7 +756,7 @@
             "open_issues": 665,
             "owner": "alibaba",
             "repo": "lowcode-engine",
-            "stars": 15869,
+            "stars": 15868,
             "topics": [
               "alibaba",
               "low-code",
@@ -781,7 +781,7 @@
             "open_issues": 137,
             "owner": "JakHuang",
             "repo": "form-generator",
-            "stars": 9303,
+            "stars": 9302,
             "topics": [
               "element-ui",
               "form-designer",
@@ -846,7 +846,7 @@
             "open_issues": 109,
             "owner": "ly525",
             "repo": "luban-h5",
-            "stars": 6250,
+            "stars": 6251,
             "topics": [
               "ant-design",
               "design-tool",
@@ -884,7 +884,7 @@
             "open_issues": 16,
             "owner": "wangyuan389",
             "repo": "mall-cook",
-            "stars": 5616,
+            "stars": 5617,
             "topics": []
           },
           "first_seen": "2026-08-28T12:13:58.128Z"
@@ -926,7 +926,7 @@
             "open_issues": 38,
             "owner": "codebdy",
             "repo": "rxdrag",
-            "stars": 3744,
+            "stars": 3745,
             "topics": []
           },
           "first_seen": "2026-08-28T12:13:58.128Z"
@@ -1184,7 +1184,7 @@
             "open_issues": 23,
             "owner": "yangyuji",
             "repo": "h5-factory",
-            "stars": 852,
+            "stars": 853,
             "topics": [
               "h5-creater",
               "h5-editor",
@@ -1958,11 +1958,11 @@
             "id": 19745004,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-29T07:45:34Z",
-            "open_issues": 11337,
+            "last_commit": "2026-11-30T08:57:49Z",
+            "open_issues": 11343,
             "owner": "odoo",
             "repo": "odoo",
-            "stars": 56186,
+            "stars": 56204,
             "topics": [
               "apps",
               "business",
@@ -1987,11 +1987,11 @@
             "id": 1864194,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-29T05:37:11Z",
-            "open_issues": 1192,
+            "last_commit": "2026-11-30T08:46:47Z",
+            "open_issues": 1202,
             "owner": "frappe",
             "repo": "frappe",
-            "stars": 11173,
+            "stars": 11180,
             "topics": [
               "cms",
               "email",
@@ -2025,11 +2025,11 @@
             "id": 168429268,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-27T19:23:05Z",
-            "open_issues": 182,
+            "last_commit": "2026-11-30T07:18:48Z",
+            "open_issues": 181,
             "owner": "BuilderIO",
             "repo": "builder",
-            "stars": 8892,
+            "stars": 8893,
             "topics": [
               "angular",
               "builder",
@@ -2155,7 +2155,7 @@
             "open_issues": 30,
             "owner": "ascoders",
             "repo": "weekly",
-            "stars": 31724,
+            "stars": 31726,
             "topics": [
               "awesome",
               "frontend",
@@ -2211,7 +2211,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T07:57:36.241Z",
+    "last_updated": "2026-11-30T08:59:56.587Z",
     "original_repository_info": {
       "archived": false,
       "description": "国内低代码平台从业者交流",
@@ -2223,7 +2223,7 @@
       "open_issues": 11,
       "owner": "taowen",
       "repo": "awesome-lowcode",
-      "stars": 14749,
+      "stars": 14747,
       "topics": [
         "awesome",
         "awsome",
