@@ -2,8 +2,8 @@
 
 ## 全栈平台
 
-* [Appsmith](https://www.appsmith.com/)（[Github](https://github.com/appsmithorg/appsmith) ⭐ 41,333 | 🐛 4,497 | 🌐 TypeScript | 📅 2026-12-01）
-* [ILLA Cloud/艾拉云](https://www.illacloud.com/)（[Github](https://github.com/illacloud/illa-builder) ⭐ 12,369 | 🐛 43 | 🌐 TypeScript | 📅 2026-12-01）
+* [Appsmith](https://www.appsmith.com/)（[Github](https://github.com/appsmithorg/appsmith) ⭐ 41,342 | 🐛 4,494 | 🌐 TypeScript | 📅 2026-12-02）
+* [ILLA Cloud/艾拉云](https://www.illacloud.com/)（[Github](https://github.com/illacloud/illa-builder) ⭐ 12,370 | 🐛 43 | 🌐 TypeScript | 📅 2026-12-01）
 * [明道云](https://www.mingdao.com/) 支持公共云和私有部署，私有部署在Github可获得[免费社区版下载](https://github.com/mingdaocom/private-deployment) ⭐ 378 | 🐛 1 | 📅 2025-12-16
 * [双链DaaS](https://github.com/doublechaintech/daas-start-kit) ⭐ 164 | 🐛 0 | 🌐 TypeScript | 📅 2024-10-23
   * [大型系统构建案例-1.5K Stars](https://github.com/doublechaintech/scm-biz-suite) ⭐ 2,823 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-10
@@ -162,7 +162,7 @@
 * [点石](https://www.h5ds.com/)
 
 * 腾讯-tmagic-editor
-  * [开源的页面可视化搭建编辑器tmagic-editor](https://github.com/Tencent/tmagic-editor) ⭐ 4,968 | 🐛 83 | 🌐 TypeScript | 📅 2026-12-01
+  * [开源的页面可视化搭建编辑器tmagic-editor](https://github.com/Tencent/tmagic-editor) ⭐ 4,968 | 🐛 80 | 🌐 TypeScript | 📅 2026-12-02
 
 * 京东-通天塔
   * [京东商城活动页面构建系统——通天塔](https://blog.csdn.net/zl1zl2zl3/article/details/84661421)
@@ -218,10 +218,10 @@
 
 ## ![Open Source Love svg3](https://badges.frapsoft.com/os/v3/open-source.svg?v=103)
 
-* [jeecg-boot](https://github.com/zhangdaiscott/jeecg-boot) ⭐ 48,694 | 🐛 10 | 🌐 Java | 📅 2026-11-11
-* [好未来晓黑板go-zero微服务框架](https://github.com/tal-tech/go-zero) ⭐ 33,449 | 🐛 272 | 🌐 Go | 📅 2026-12-01: 你不需要懂微服务，懂业务就行
-* [NocoBase](https://github.com/nocobase/nocobase) ⭐ 25,081 | 🐛 291 | 🌐 TypeScript | 📅 2026-12-01：极易扩展的无代码开发平台
-* [百度-amis](https://github.com/baidu/amis) ⭐ 18,887 | 🐛 1,716 | 🌐 TypeScript | 📅 2026-11-27
+* [jeecg-boot](https://github.com/zhangdaiscott/jeecg-boot) ⭐ 48,705 | 🐛 10 | 🌐 Java | 📅 2026-12-02
+* [好未来晓黑板go-zero微服务框架](https://github.com/tal-tech/go-zero) ⭐ 33,451 | 🐛 271 | 🌐 Go | 📅 2026-12-01: 你不需要懂微服务，懂业务就行
+* [NocoBase](https://github.com/nocobase/nocobase) ⭐ 25,105 | 🐛 299 | 🌐 TypeScript | 📅 2026-12-02：极易扩展的无代码开发平台
+* [百度-amis](https://github.com/baidu/amis) ⭐ 18,889 | 🐛 1,716 | 🌐 TypeScript | 📅 2026-11-27
   * [Ovine](https://github.com/CareyToboo/ovine) ⭐ 745 | 🐛 30 | 🌐 JavaScript | 📅 2026-02-03：基于 amis 补全了路由、权限相关的组件
   * [爱速搭](https://suda.baidu.com/)
 * <https://github.com/alibaba/lowcode-engine> ⭐ 15,868 | 🐛 665 | 🌐 TypeScript | 📅 2025-03-10
@@ -235,7 +235,7 @@
 * [Vue-Layout](https://github.com/jaweii/Vue-Layout) ⭐ 3,245 | 🐛 12 | 🌐 JavaScript | 📅 2019-11-12
 * [sparrow-js](https://github.com/sparrow-js/sparrow) ⚠️ Archived
   * [实时输出前端代码，折腾大半年的开源项目 sparrow-js](https://www.v2ex.com/t/718505)
-* [华炎魔方](https://github.com/steedos/steedos-platform/) ⭐ 1,589 | 🐛 583 | 🌐 TypeScript | 📅 2026-11-18
+* [华炎魔方](https://github.com/steedos/steedos-platform/) ⭐ 1,589 | 🐛 585 | 🌐 TypeScript | 📅 2026-12-02
   * [低代码 DevOps 平台协议](https://low-code-protocol.com/docs/overview)
 * [W5 SOAR](https://github.com/w5teams/w5) ⭐ 1,547 | 🐛 20 | 🌐 Python | 📅 2024-06-24
 * [OpenDataV - 基于Vue3的拖拽式、低代码数据可视化平台](https://github.com/AnsGoo/openDataV) ⭐ 1,370 | 🐛 4 | 🌐 TypeScript | 📅 2026-10-26
@@ -243,14 +243,14 @@
   * [可视化在线编辑器架构设计](https://juejin.cn/post/6844903455417434119)
 * [pipeline-editor](https://github.com/page-pipepline/pipeline-editor) ⭐ 1,014 | 🐛 17 | 🌐 JavaScript | 📅 2023-01-07
   * [【第1524期】页面可视化搭建工具技术要点](https://mp.weixin.qq.com/s/90JJAFhGokKmicOQZxdAGg)
-* [h5maker](https://github.com/zhengguorong/h5maker) ⭐ 908 | 🐛 61 | 🌐 Vue | 📅 2026-02-11
+* [h5maker](https://github.com/zhengguorong/h5maker) ⭐ 907 | 🐛 61 | 🌐 Vue | 📅 2026-02-11
 * [h5-factory](https://github.com/yangyuji/h5-factory) ⭐ 853 | 🐛 23 | 🌐 Vue | 📅 2023-03-03
   * [一个简单易用的电商活动页面生成系统](https://juejin.im/post/5cf328706fb9a07f042030f0)
 * [阿里-sula](https://github.com/umijs/sula) ⭐ 780 | 🐛 63 | 🌐 TypeScript | 📅 2022-11-11
 * [Esview ](https://github.com/furioussoul/esview) ⭐ 771 | 🐛 6 | 🌐 JavaScript | 📅 2024-09-19
 * [layoutit](https://github.com/justjavac/layoutit) ⭐ 760 | 🐛 0 | 🌐 HTML | 📅 2019-06-06
 * [StaringOS MtBird](https://github.com/staringos/mtbird) ⭐ 753 | 🐛 1 | 🌐 TypeScript | 📅 2024-05-22: 开源小程序、H5、网站低代码平台，无需代码，拖拽操作快速生成页面应用，数据可视化接入，定制业务自由拓展.
-* [Web Designer](https://github.com/xiaoai7904/web_designer) ⭐ 644 | 🐛 39 | 🌐 JavaScript | 📅 2023-10-13
+* [Web Designer](https://github.com/xiaoai7904/web_designer) ⭐ 643 | 🐛 39 | 🌐 JavaScript | 📅 2023-10-13
 * [视搭-视频可视化搭建](https://github.com/tnfe/shida) ⭐ 616 | 🐛 16 | 🌐 Vue | 📅 2024-11-27
 * [Vue Json Design](https://github.com/fyl080801/vjdesign) ⭐ 593 | 🐛 14 | 🌐 Vue | 📅 2023-03-03
 * [随心秀](https://github.com/lzuntalented/lz-h5-edit) ⭐ 526 | 🐛 14 | 🌐 JavaScript | 📅 2023-08-17
@@ -279,7 +279,7 @@
 * [antd-visual-editor](https://github.com/xinyu198736/antd-visual-editor) ⭐ 3 | 🐛 5 | 🌐 JavaScript | 📅 2022-01-20
 * [阿里-飞冰](https://ice.work/)
 * [阿里-formilyjs](https://formilyjs.org/)
-  * <https://github.com/alibaba/designable> ⭐ 3,521 | 🐛 62 | 🌐 TypeScript | 📅 2025-04-07
+  * <https://github.com/alibaba/designable> ⭐ 3,522 | 🐛 62 | 🌐 TypeScript | 📅 2025-04-07
   * [MegaLayout - 下一代Formily表单布局解决方案](https://zhuanlan.zhihu.com/p/133906363)
 * [panel-magic](https://ricbet.github.io/panel-magic/)
   * [基于 Angular 的小程序可视化编辑器 Panel-Magic 的实现解析](https://zhuanlan.zhihu.com/p/101677992)
@@ -289,10 +289,10 @@
 
 ***
 
-* <https://github.com/odoo/odoo> ⭐ 56,244 | 🐛 11,378 | 🌐 Python | 📅 2026-12-01
-* <https://github.com/frappe/frappe> ⭐ 11,190 | 🐛 1,187 | 🌐 Python | 📅 2026-12-01
-* <https://github.com/BuilderIO/builder> ⭐ 8,892 | 🐛 179 | 🌐 TypeScript | 📅 2026-12-01
-* <https://github.com/blocks/blocks> ⭐ 5,096 | 🐛 68 | 🌐 JavaScript | 📅 2026-12-01
+* <https://github.com/odoo/odoo> ⭐ 56,272 | 🐛 11,522 | 🌐 Python | 📅 2026-12-02
+* <https://github.com/frappe/frappe> ⭐ 11,196 | 🐛 1,195 | 🌐 Python | 📅 2026-12-02
+* <https://github.com/BuilderIO/builder> ⭐ 8,891 | 🐛 178 | 🌐 TypeScript | 📅 2026-12-02
+* <https://github.com/blocks/blocks> ⭐ 5,097 | 🐛 68 | 🌐 JavaScript | 📅 2026-12-01
 * <https://github.com/imgcook/imove> ⭐ 3,717 | 🐛 41 | 🌐 TypeScript | 📅 2022-03-22
 * <https://github.com/vigetlabs/colonel-kurtz> ⭐ 320 | 🐛 33 | 🌐 JavaScript | 📅 2023-06-03
 * <https://github.com/ipselon/structor>
@@ -513,4 +513,4 @@
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
